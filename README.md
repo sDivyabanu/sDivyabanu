@@ -135,7 +135,9 @@
 ### Contributions
 
 
-<img src="https://img.shields.io/badge/Total_Contributions-1%2C126-161B22?style=for-the-badge&labelColor=161B22&logo=github&logoColor=8B9DFF" alt="Total Contributions"/>
+<a href="https://github.com/sDivyabanu">
+  <img src="https://img.shields.io/badge/View%20contributions-on%20GitHub-161B22?style=for-the-badge&labelColor=161B22&logo=github&logoColor=8B9DFF" alt="View contributions on GitHub"/>
+</a>
 
 
 <br/><br/>

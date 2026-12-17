@@ -132,14 +132,7 @@
 
 <div align="center">
 
-### Contributions
 
-
-<img
-  src="https://github-stats-livid-three.vercel.app/activity?user=sDivyabanu&theme=dark&palette=mono&style=spark"
-  width="100%"
-  alt="GitHub contributions over the past year"
-/>
 
 
 <br/><br/>
